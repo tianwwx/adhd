@@ -1,0 +1,8 @@
+{
+  "id": "adhd",
+  "name": "ADHD",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.6"
+  }
+}
